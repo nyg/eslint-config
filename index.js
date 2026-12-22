@@ -11,6 +11,7 @@ import { typescriptRules, unusedVariablesOptions } from './typescript-rules.js'
 
 export const base = [
    globalIgnores(['**/dist/**', '**/coverage/**'], 'nyg/ignores'),
+   { name: 'nyg/linter-options', linterOptions: { noInlineConfig: true } },
    { name: 'nyg/javascript', ...js.configs.recommended },
    {
       name: 'nyg/base',
