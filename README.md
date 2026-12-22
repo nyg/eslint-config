@@ -5,7 +5,7 @@ My ESLint presets.
 ## Install
 
 ```sh
-pnpm add -D eslint github:nyg/eslint-config#v1.0.1
+pnpm add -D eslint github:nyg/eslint-config#v1.1.0
 ```
 
 The plugins come with the package: a project needs only `eslint` and this package. Next.js projects also keep `eslint-config-next`.
@@ -21,6 +21,8 @@ The plugins come with the package: a project needs only `eslint` and this packag
 | `nextWithTypescript` | `@nyg/eslint-config/next` | `next` plus `eslint-config-next/typescript` |
 
 Unused variables, arguments and caught errors are allowed when their name starts with `_`.
+
+`base` ignores inline configuration comments such as `eslint-disable`, in every linted file: a finding is fixed or stays visible. ESLint reports each ignored comment as a warning.
 
 ## Usage
 
